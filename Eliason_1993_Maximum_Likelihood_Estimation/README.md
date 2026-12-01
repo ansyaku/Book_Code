@@ -8,4 +8,13 @@ Kode pendamping untuk buku:
 
 ## Isi folder
 
-Kode akan ditambahkan per bab.
+Terjemahan R dari program GAUSS di Appendix buku. Setiap file berisi fungsi
+`*_strts()` (nilai awal), `*_loglik()` (log-likelihood), `*_entropy()`, dan
+`*_fit()` (pengganti modul MAXLIK GAUSS, memakai `optim`).
+
+| File | Model | Appendix (hlm.) |
+|---|---|---|
+| `01_normal_pdf.R` | Normal PDF (mean identitas, varians link log) | 68–71 |
+| `02_gamma_pdf.R` | Gamma PDF (mean dan shape link log) | 71–74 |
+| `03_multinomial_pf.R` | Multinomial logit PF | 75–77 |
+| `04_bivariate_normal_pdf.R` | Bivariate Normal PDF | 78–82 |
